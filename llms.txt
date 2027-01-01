@@ -1,13 +1,13 @@
 # SneeLand for Sneefee & Snee
 
-> A backup archive of the works that Sneefee published from 2007 to 2017.
+> A fan archive of the works that Sneefee published from 2007 to 2017.
 
-Sneefee, also known as Snee, is an artist who drew TMNT comics and illustrations from 2007 to 2017. The copyright of all works belongs to the artist. The site also contains adult (NSFW) works, which are marked as such.
+Sneefee, also known as Snee, is an artist who drew TMNT comics and illustrations from 2007 to 2017. This site is an archive run by fans. It is not run by Sneefee, and nobody here can contact Sneefee. The copyright of all works belongs to the artist. The site also contains adult (NSFW) works, which are marked as such.
 
 ## Main pages in English
 
-- [SneeLand for Sneefee & Snee](https://sneefee-sneeland-fan.github.io/): An archive of works by Sneefee, also known as Snee, who drew TMNT and tcest illustrations and comics with Leo, Raph, Mikey and Don.
-- [About](https://sneefee-sneeland-fan.github.io/about.html): Who is Sneefee? Sneefee is an artist who drew TMNT comics and illustrations from 2007 to 2017.
+- [SneeLand for Sneefee & Snee](https://sneefee-sneeland-fan.github.io/): A fan archive of TMNT and tcest comics and illustrations by Sneefee (Snee), with Leo, Raph, Mikey and Don. Run by fans, not by Sneefee.
+- [About](https://sneefee-sneeland-fan.github.io/about.html): Who is Sneefee? An artist who drew TMNT comics and illustrations from 2007 to 2017. SneeLand is a fan archive of these works, not run by Sneefee.
 - [Black And Blue](https://sneefee-sneeland-fan.github.io/black-and-blue.html): Black And Blue, a fan comic by Sneefee (Snee) for the movie TMNT (2007). Read every chapter online in English.
 - [Blogs](https://sneefee-sneeland-fan.github.io/blogs.html): Posts saved from social media about Sneefee (Snee), and the update log of this site.
 - [Comics](https://sneefee-sneeland-fan.github.io/comics.html): Short TMNT comics by Sneefee (Snee), to read online in English.
@@ -16,10 +16,10 @@ Sneefee, also known as Snee, is an artist who drew TMNT comics and illustrations
 
 ## Main pages in Simplified Chinese (简体中文)
 
-- [关于](https://sneefee-sneeland-fan.github.io/about-cn.html): 谁是Sneefee？ Sneefee是自2007来绘制TMNT漫画与插画的画家，在2017年退出并删除关闭了大部分账号和网站。10年间，TA为我们绘制了许多高质量漫画，最出名的便是《Black and Blue》。 归档来源？ 本存档数据来
+- [关于](https://sneefee-sneeland-fan.github.io/about-cn.html): 谁是Sneefee？Sneefee是2007年到2017年绘制TMNT漫画与插画的画家，最出名的作品是《Black and Blue》。SneeLand是粉丝存档网站，并非Sneefee本人运营。
 - [Black And Blue（中文论坛合作翻译）](https://sneefee-sneeland-fan.github.io/black-and-blue-cn.html): 一部关于电影《TMNT》(2007) 的粉丝同人漫画作品，由 Sneefee制作。 此中文译本来自于中文论坛龟爱联萌贴吧（点击查看来源）和龟爱联萌忍者神龟同人论坛（网站已关闭https://www.tmntgalm.com/）。 我们已发布
 - [Black And Blue（精翻中文）](https://sneefee-sneeland-fan.github.io/black-and-blue-zh.html): 一部关于电影《TMNT》(2007) 的粉丝同人漫画作品，由 Sneefee制作。 此精致翻译的中文译本由粉丝 @isga 制作，其重新翻译和编辑了所有的漫画文件，我们推荐观看此版本。 另外我们还提供由多位中文论坛爱好者共同翻译的合作中文版
-- [SneeLand for Sneefee & Snee](https://sneefee-sneeland-fan.github.io/cn.html): Sneefee（又名Snee）的作品存档：2007年到2017年创作的TMNT与tcest漫画和插画，主角是Leo、Raph、Mikey和Don。
+- [SneeLand for Sneefee & Snee](https://sneefee-sneeland-fan.github.io/cn.html): Sneefee（又名Snee）作品的粉丝存档：2007年到2017年创作的TMNT与tcest漫画和插画，主角是Leo、Raph、Mikey和Don。本站由粉丝运营，并非Sneefee本人。
 - [漫画](https://sneefee-sneeland-fan.github.io/comics-cn.html): Sneefee（Snee）创作的TMNT短篇漫画，可在线阅读中文版。
 
 ## All pages
